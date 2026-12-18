@@ -8,41 +8,15 @@
   <body>
     <h1>Rock, Paper , Scissors</h1>
     <button onClick="
-    playGame();
-    let result = '';
-    if(computerMove === 'rock'){
-      result = 'tie';
-    }else if(computerMove === 'paper'){
-      result = 'Bot wins';
-    }else if(computerMove === 'scissors'){
-      result = 'You Win';
-    }
-    alert(`Computer move: ${computerMove} \n Result: ${result}`);
+    choice('rock');
     ">Rock</button>
     <button onClick="
-     playGame();
-   result = '';
-    if(computerMove === 'rock'){
-      result = 'You Wins';
-    }else if(computerMove === 'paper'){
-      result = 'Ties';
-    }else if(computerMove === 'scissors'){
-      result = 'Bot Wins';
-    }
-    alert(`Computer move: ${computerMove} \n Result: ${result}`);
+    choice('paper');
     ">Paper</button>
 
     <button onClick="
-    playGame();
-   result = '';
-    if(computerMove === 'rock'){
-      result = 'Bot Wins';
-    }else if(computerMove === 'paper'){
-      result = 'You Wins';
-    }else if(computerMove === 'scissors'){
-      result = 'Ties';
-    }
-    alert(`Computer move: ${computerMove} \n Result: ${result}`);">Scissors</button>  
+    choice('scissors');
+   ">Scissors</button>  
     
 <script>
  let computerMove ='';
@@ -57,7 +31,43 @@ function playGame(){
       computerMove = 'scissors';
     }
 } 
+function choice(userInput){
+  if(userInput === 'rock'){
+    playGame();
+    let result = '';
+    if(computerMove === 'rock'){
+      result = 'tie';
+    }else if(computerMove === 'paper'){
+      result = 'Bot wins';
+    }else if(computerMove === 'scissors'){
+      result = 'You Win';
+    }
+    alert(`Computer move: ${computerMove} \n Result: ${result}`);
+  } else if(userInput === 'paper'){
+    playGame();
+   result = '';
+    if(computerMove === 'rock'){
+      result = 'You Wins';
+    }else if(computerMove === 'paper'){
+      result = 'Ties';
+    }else if(computerMove === 'scissors'){
+      result = 'Bot Wins';
+    }
+    alert(`Computer move: ${computerMove} \n Result: ${result}`);
+  } else if(userInput === 'scissors'){
+    playGame();
+   result = '';
+    if(computerMove === 'rock'){
+      result = 'Bot Wins';
+    }else if(computerMove === 'paper'){
+      result = 'You Wins';
+    }else if(computerMove === 'scissors'){
+      result = 'Ties';
+    }
+    alert(`Computer move: ${computerMove} \n Result: ${result}`);
 
+  }
+}
 </script>
   </body>
 </html>
