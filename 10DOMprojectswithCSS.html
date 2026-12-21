@@ -1,0 +1,84 @@
+ <!DOCTYPE>
+<html>
+  <head>
+    <title>DOM Projects </title>
+  <style>
+
+    body{
+      font-family:Arial;
+    }
+    .subscribe{
+      background-color: black;
+      color:white;
+      padding-left : 15px;
+      padding-right : 15px;
+      padding-top : 10px;
+      padding-bottom : 10px;
+      font-weight:bold;
+      border-radius: 50px;
+      cursor: pointer;
+      margin-bottom:30px;
+    }
+    .is-subscribed{
+      background-color: rgb(240, 240, 240);
+      color:black;
+    }
+    .js-input{
+      font-size:15px;
+     /* padding-left : 10px;
+      padding-right : 10px;
+      padding-top : 5px;
+      padding-bottom : 5px;
+    */
+    padding: 10px;
+      }
+    .calculate-button{
+        background-color: green;
+        color: white;
+        border: none;
+        font-size: 15px;
+        padding:12px 15px;
+        cursor: pointer;
+      
+    }
+
+  </style>
+  </head>
+  <body>
+    <p>YouTube Subscribe Button</p>
+    <button onClick="
+    subscribe();
+    "class="js-button subscribe">Subscribe</button>
+    <p>Amazon Shipping Calculator</p>
+    <p>Orders under $40 = +$10 shipping</p>
+    <p>Orders over $40 = Free Shipping</p>
+    <input placeholder="Cost Of Orders"
+    class="js-cost js-input">
+    <button onClick="
+    call();
+    " class="calculate-button">Calculate</button>
+    <p class="js-total-cost"></p>
+ <script>
+  function subscribe(){
+     const button = document.querySelector('.js-button');
+     if(button.innerText === 'Subscribe'){
+      button.innerHTML ='Subscribed';
+      button.classList.add('is-subscribed');
+     }else{
+      button.innerHTML ='Subscribe';
+      button.classList.remove('is-subscribed');
+     }
+  }
+  function call(){
+    const inputElement = document.querySelector('.js-cost');
+      let cost = Number(inputElement.value);
+      console.log(cost);
+    if(cost < 40){
+      cost = cost + 10;
+    }
+  document.querySelector('.js-total-cost')
+  .innerHTML= `$${cost}`;
+  }
+  </script>
+    </body>
+</html>

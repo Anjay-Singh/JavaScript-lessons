@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Rock, Paper , Scissors
+    </title>
+    <link
+    rel="stylesheet"
+    href="styles/10DOMrpsCSS.css">
+  </head>
+  <body>
+    <h1>Rock, Paper , Scissors</h1>
+    <button onClick="
+    choice('rock');
+    "class="move-button">
+    <img src = "images/images (1).jpg"class="move-icon">
+     </button>
+
+    <button onClick="
+    choice('paper');
+    " class="move-button">
+    <img src ="images/images.jpg" class="move-icon"></button>
+
+    <button onClick="
+    choice('scissors');
+   "class="move-button">
+  <img src ="images/images (2).jpg" class="move-icon"></button>  
+   <p class="js-results"></p>
+   <p class="js-moves"></p>
+   <p class="js-score"></p>
+   <button onClick="resetScore(); updateScore();">Reset</button>
+   
+
+    <script src="scripts/10-domrpsCSS.js">  </script>
+  </body>
+</html>

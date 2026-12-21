@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Objects</title>
+  </head>
+  <body>
+    <script>
+      const product = {
+        name: 'Laptop',
+        price: 120000,
+        ['product-delivery']: '1day',
+        // Nested objects
+        rating:{
+          rate: 4.5,
+          count: 1000
+          },
+        fun: function function1(){
+          console.log('Hello');
+        }
+      };
+      console.log(product);
+      console.log(product.name);
+      console.log(product.price);
+      console.log(product['product-delivery']);
+      product.price = 100000;
+      console.log(product.price);
+      console.log(product);
+      console.log(product.rating.count);
+      console.log(product.fun());
+      // use of JSON.stringify() and JSON.parse()
+      console.log(JSON.stringify(product));
+      console.log(JSON.parse(JSON.stringify(product))) ;
+      
+    </script>
+  </body>
+</html>
